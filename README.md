@@ -1,50 +1,120 @@
-# Welcome to your Expo app 👋
+# Neumorphic Scientific Calculator 🧮
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A sleek, modern mobile calculator application built with **React Native** and **Expo**. This project features a stunning **3D Neumorphic (Soft UI) design** that adapts seamlessly to Light and Dark modes, complete with scientific functions and a history log.
 
-## Get started
+![App Screenshot](https://res.cloudinary.com/dtbytfxzs/image/upload/v1769876490/portfolio/1769876490477-Calculator.png)
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+* **🎨 Adaptive Neumorphic UI:** A soft, tactile 3D interface that looks beautiful in both Light and Dark system themes.
+* **📐 Scientific Mode:** Toggle between basic arithmetic and advanced functions (sin, cos, tan, log, roots, etc.) with a single tap.
+* **🕒 History Log:** Tracks your calculations. Tap the clock icon to view past equations and restore them.
+* **📱 Responsive Layout:** Perfectly scaled UI that works on devices of all sizes.
+* **🌗 Smart Theming:** Automatically detects your device's theme (Dark/Light) and adjusts colors instantly.
+* **∡ Angle Modes:** Switch between Degrees (DEG) and Radians (RAD) for trigonometry.
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+* **Framework:** [React Native](https://reactnative.dev/) (via [Expo](https://expo.dev/))
+* **Language:** JavaScript / React Hooks
+* **Navigation:** Expo Router
+* **State Management:** React Context / Local State
+* **Build Tool:** EAS (Expo Application Services)
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Getting Started
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Follow these instructions to run the project locally on your machine.
 
-## Get a fresh project
+### Prerequisites
+Make sure you have the following installed:
+* [Node.js](https://nodejs.org/) (LTS version recommended)
+* [Git](https://git-scm.com/)
+* **Expo Go App** on your physical phone (Android/iOS) OR an Android Emulator installed.
 
-When you're ready, run:
+### Installation
 
-```bash
-npm run reset-project
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/Neumorphic-Calculator.git](https://github.com/YOUR_USERNAME/Neumorphic-Calculator.git)
+    cd Neumorphic-Calculator
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Start the development server:**
+    ```bash
+    npx expo start
+    ```
+
+4.  **Run on your device:**
+    * **Physical Phone:** Open the **Expo Go** app and scan the QR code displayed in the terminal.
+    * **Emulator:** Press `a` in the terminal to launch on Android Emulator, or `i` for iOS Simulator (Mac only).
+
+---
+
+## 📦 Building the APK (Android)
+
+To generate a standalone `.apk` file that you can install on any Android device:
+
+1.  **Install EAS CLI:**
+    ```bash
+    npm install -g eas-cli
+    ```
+
+2.  **Log in to Expo:**
+    ```bash
+    eas login
+    ```
+
+3.  **Configure the Build:**
+    ```bash
+    eas build:configure
+    ```
+
+4.  **Run the Build Command:**
+    ```bash
+    eas build -p android --profile preview
+    ```
+
+5.  **Download:**
+    Once the build finishes, the terminal will provide a direct link to download your `.apk` file.
+
+---
+
+## 📂 Project Structure
+
+```text
+/
+├── app/                  # Screens and Navigation (Expo Router)
+│   ├── index.tsx         # Main Calculator Screen
+│   └── _layout.tsx       # Root Layout
+├── assets/               # Images, Icons, and Splash Screens
+├── components/           # Reusable UI Components
+│   └── ui/
+│       ├── Button.js     # Neumorphic Button Component
+│       ├── Display.js    # Calculator Screen Component
+│       └── History.js    # History Modal Component
+├── hooks/                # Custom Logic Hooks
+│   └── useCalculator.js  # Core Calculation Engine
+├── theme/                # Design Tokens
+│   └── colors.js         # Light/Dark Color Palettes
+├── utils/                # Helper Functions
+│   └── logic.js          # Pure Math Logic
+└── app.json              # Expo Configuration
+
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🤝 Contributing
+Contributions are welcome! If you have suggestions for new features or bug fixes:
+* Fork the repo.
+* Create a new branch (git checkout -b feature-name).
+* Commit your changes.
+* Push to the branch and open a Pull Request.
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 License
+This project is open-source and available under the MIT License.
